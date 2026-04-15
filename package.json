@@ -1,0 +1,9 @@
+{
+  "name": "carrom-gesture-edition",
+  "version": "1.0.0",
+  "description": "Carrom Game with MediaPipe Hands",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "dependencies": {}
+}
